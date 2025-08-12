@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: flow_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: flow
+      MYSQL_USER: flowuser
+      MYSQL_PASSWORD: flow123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./docs/sql/flow_init.sql:/docker-entrypoint-initdb.d/flow_init.sql
+      - ./mysql-config:/etc/mysql/conf.d
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    networks:
+      - flow-network
+
+  adminer:
+    image: adminer
+    container_name: flow_adminer
+    restart: always
+    ports:
+      - "8080:8080"
+    networks:
+      - flow-network
+    depends_on:
+      - mysql
+
+volumes:
+  mysql_data:
+    driver: local
+
+networks:
+  flow-network:
+    driver: bridge

@@ -1,0 +1,1 @@
+import{B as a}from"./index-DtnEWHUW.js";import{d as t,a5 as s,_ as o,u as n,aa as _,a6 as i,G as p}from"./vue-6-ooaciO.js";const w=t({__name:"Drawer1",setup(m){return(r,e)=>(o(),s(n(a),_(r.$attrs,{title:"Drawer Title",width:"50%"}),{default:i(()=>e[0]||(e[0]=[p(" Drawer Info. ",-1)])),_:1,__:[0]},16))}});export{w as _};

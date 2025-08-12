@@ -1,0 +1,1 @@
+import{c as e}from"./entry/index-Bmsw5SJJ.js";import{Z as t,_ as c}from"./vue-6-ooaciO.js";import"./antd-DV0kXdni.js";const o={},s={class:"m-10 auth-page"};function a(r,_){return c(),t("div",s,"Test 角色可见")}const d=e(o,[["render",a],["__scopeId","data-v-c173ec8b"]]);export{d as default};

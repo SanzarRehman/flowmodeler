@@ -1,0 +1,1 @@
+import{c as e}from"./entry/index-Bmsw5SJJ.js";import{Z as t,_ as a}from"./vue-6-ooaciO.js";import"./antd-DV0kXdni.js";const c={},o={class:"m-10 auth-page"};function r(s,_){return a(),t("div",o,"Super 角色可见")}const m=e(c,[["render",r],["__scopeId","data-v-ed0a1a5e"]]);export{m as default};
